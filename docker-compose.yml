@@ -1,0 +1,10 @@
+services:
+  avivo-app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8080:5173"
+    container_name: avivo-user-management
+    restart: unless-stopped
+
