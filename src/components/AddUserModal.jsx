@@ -11,6 +11,8 @@ import {
   FormLabel,
   Input,
   VStack,
+  Text,
+  Box,
 } from '@chakra-ui/react'
 import { useState } from 'react'
 
@@ -70,6 +72,11 @@ const AddUserModal = ({ isOpen, onClose, onAdd }) => {
         <ModalCloseButton />
         <form onSubmit={handleSubmit}>
           <ModalBody>
+            <Box mb={4} p={3} bg="gray.50" borderRadius="md">
+              <Text fontSize="sm" color="gray.600">
+                Note: Only fields displayed in the table are added here due to time constraints. 
+              </Text>
+            </Box>
             <VStack spacing={4}>
               <FormControl isRequired>
                 <FormLabel>First Name</FormLabel>
